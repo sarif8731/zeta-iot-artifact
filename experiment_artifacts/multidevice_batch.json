@@ -1,0 +1,34 @@
+{
+ "batch_size": 1024,
+ "snapshots_per_device": 2048,
+ "n_devices": 9,
+ "devices": [
+  "Danmini_Doorbell",
+  "Ecobee_Thermostat",
+  "Ennio_Doorbell",
+  "Philips_B120N10_Baby_Monitor",
+  "Provision_PT_737E_Security_Camera",
+  "Provision_PT_838_Security_Camera",
+  "Samsung_SNH_1011_N_Webcam",
+  "SimpleHome_XCS7_1002_WHT_Security_Camera",
+  "SimpleHome_XCS7_1003_WHT_Security_Camera"
+ ],
+ "train_time_all_s": 3.0,
+ "single_model": {
+  "batch_ms_mean": 110.295,
+  "ms_per_snapshot": 0.10771,
+  "snapshots_per_s": 9284
+ },
+ "multidevice": {
+  "wall_s": 2.35,
+  "total_snapshots": 18432,
+  "ms_per_snapshot": 0.1276,
+  "snapshots_per_s": 7837,
+  "queued_snapshots_total": 0,
+  "models_plus_data_alloc_MB": 40.8,
+  "serialized_MB_total": 33.6,
+  "replay_peak_alloc_MB": 13.2
+ },
+ "memory_note": "in-process allocated bytes via tracemalloc, attributed to model+data load vs replay; per-device in-RAM ensemble ~ models_plus_data_alloc_MB/9",
+ "note": "round-robin interleave; queues drain when a full batch accumulates. Compare snapshots_per_s: single-model vs multi-device dispatch."
+}

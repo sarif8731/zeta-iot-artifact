@@ -1,0 +1,15 @@
+{
+ "mode": "shuffled",
+ "n_train": 29728,
+ "n_val": 9909,
+ "n_test": 9911,
+ "train_time_s": 202.0,
+ "thr_instance": 4.4289,
+ "thr_window": 0.562,
+ "fpr_instance": 0.0107,
+ "fpr_window": 0.0166,
+ "n_test_windows": 901,
+ "val_window_score_q99": 0.562,
+ "test_window_score_median": 0.0862,
+ "test_window_score_max": 0.8751
+}

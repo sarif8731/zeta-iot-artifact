@@ -1,0 +1,553 @@
+{
+ "protocol": "identical to matched_fpr.py; thresholds on benign validation per rule at matched window-FPR budget; TDR on all attack windows",
+ "W": 11,
+ "budgets": [
+  0.01,
+  0.0145
+ ],
+ "data_note": "public N-BaIoT feature release (Zenodo 3673877, min-max scaled): benign subsample seeded rs=42 <=15k; Mirai systematic stride <=15k; per-device z-standardisation on validation",
+ "cost_note": "max/mean fusion cost = sum of 3 component scorings + argmax/mean; components cost 1/3 of fusion",
+ "per_device": {
+  "Danmini_Doorbell": {
+   "budgets": {
+    "0.01": {
+     "IF": {
+      "thr": 0.359,
+      "fpr_achieved": 0.0147,
+      "tdr": 1.0
+     },
+     "OCSVM": {
+      "thr": 0.4664,
+      "fpr_achieved": 0.0074,
+      "tdr": 1.0
+     },
+     "AE": {
+      "thr": -0.041,
+      "fpr_achieved": 0.0037,
+      "tdr": 1.0
+     },
+     "max": {
+      "thr": 0.5016,
+      "fpr_achieved": 0.011,
+      "tdr": 1.0
+     },
+     "mean": {
+      "thr": 0.2,
+      "fpr_achieved": 0.011,
+      "tdr": 1.0
+     },
+     "overlap": {
+      "n_attack_windows": 1363,
+      "caught_max_missed_mean": 0,
+      "caught_mean_missed_max": 0,
+      "caught_both": 1363,
+      "missed_both": 0
+     }
+    },
+    "0.0145": {
+     "IF": {
+      "thr": 0.3542,
+      "fpr_achieved": 0.0147,
+      "tdr": 1.0
+     },
+     "OCSVM": {
+      "thr": 0.3848,
+      "fpr_achieved": 0.0074,
+      "tdr": 1.0
+     },
+     "AE": {
+      "thr": -0.0426,
+      "fpr_achieved": 0.0147,
+      "tdr": 1.0
+     },
+     "max": {
+      "thr": 0.4688,
+      "fpr_achieved": 0.0221,
+      "tdr": 1.0
+     },
+     "mean": {
+      "thr": 0.1945,
+      "fpr_achieved": 0.011,
+      "tdr": 1.0
+     },
+     "overlap": {
+      "n_attack_windows": 1363,
+      "caught_max_missed_mean": 0,
+      "caught_mean_missed_max": 0,
+      "caught_both": 1363,
+      "missed_both": 0
+     }
+    }
+   },
+   "attack_labels": [
+    "mirai"
+   ]
+  },
+  "Ecobee_Thermostat": {
+   "budgets": {
+    "0.01": {
+     "IF": {
+      "thr": 0.568,
+      "fpr_achieved": 0.0,
+      "tdr": 1.0
+     },
+     "OCSVM": {
+      "thr": 0.8897,
+      "fpr_achieved": 0.0168,
+      "tdr": 1.0
+     },
+     "AE": {
+      "thr": 0.0411,
+      "fpr_achieved": 0.0084,
+      "tdr": 1.0
+     },
+     "max": {
+      "thr": 1.0312,
+      "fpr_achieved": 0.0084,
+      "tdr": 1.0
+     },
+     "mean": {
+      "thr": 0.4965,
+      "fpr_achieved": 0.0042,
+      "tdr": 1.0
+     },
+     "overlap": {
+      "n_attack_windows": 1363,
+      "caught_max_missed_mean": 0,
+      "caught_mean_missed_max": 0,
+      "caught_both": 1363,
+      "missed_both": 0
+     }
+    },
+    "0.0145": {
+     "IF": {
+      "thr": 0.5204,
+      "fpr_achieved": 0.0,
+      "tdr": 1.0
+     },
+     "OCSVM": {
+      "thr": 0.8389,
+      "fpr_achieved": 0.0168,
+      "tdr": 1.0
+     },
+     "AE": {
+      "thr": 0.0128,
+      "fpr_achieved": 0.0084,
+      "tdr": 1.0
+     },
+     "max": {
+      "thr": 0.9774,
+      "fpr_achieved": 0.0168,
+      "tdr": 1.0
+     },
+     "mean": {
+      "thr": 0.45,
+      "fpr_achieved": 0.0042,
+      "tdr": 1.0
+     },
+     "overlap": {
+      "n_attack_windows": 1363,
+      "caught_max_missed_mean": 0,
+      "caught_mean_missed_max": 0,
+      "caught_both": 1363,
+      "missed_both": 0
+     }
+    }
+   },
+   "attack_labels": [
+    "mirai"
+   ]
+  },
+  "Philips_B120N10_Baby_Monitor": {
+   "budgets": {
+    "0.01": {
+     "IF": {
+      "thr": 0.0061,
+      "fpr_achieved": 0.0221,
+      "tdr": 1.0
+     },
+     "OCSVM": {
+      "thr": 0.4261,
+      "fpr_achieved": 0.0294,
+      "tdr": 1.0
+     },
+     "AE": {
+      "thr": -0.1135,
+      "fpr_achieved": 0.011,
+      "tdr": 1.0
+     },
+     "max": {
+      "thr": 0.4761,
+      "fpr_achieved": 0.0257,
+      "tdr": 1.0
+     },
+     "mean": {
+      "thr": 0.1959,
+      "fpr_achieved": 0.0184,
+      "tdr": 1.0
+     },
+     "overlap": {
+      "n_attack_windows": 1363,
+      "caught_max_missed_mean": 0,
+      "caught_mean_missed_max": 0,
+      "caught_both": 1363,
+      "missed_both": 0
+     }
+    },
+    "0.0145": {
+     "IF": {
+      "thr": -0.0098,
+      "fpr_achieved": 0.0221,
+      "tdr": 1.0
+     },
+     "OCSVM": {
+      "thr": 0.4193,
+      "fpr_achieved": 0.0294,
+      "tdr": 1.0
+     },
+     "AE": {
+      "thr": -0.1185,
+      "fpr_achieved": 0.0184,
+      "tdr": 1.0
+     },
+     "max": {
+      "thr": 0.4296,
+      "fpr_achieved": 0.0294,
+      "tdr": 1.0
+     },
+     "mean": {
+      "thr": 0.0949,
+      "fpr_achieved": 0.0294,
+      "tdr": 1.0
+     },
+     "overlap": {
+      "n_attack_windows": 1363,
+      "caught_max_missed_mean": 0,
+      "caught_mean_missed_max": 0,
+      "caught_both": 1363,
+      "missed_both": 0
+     }
+    }
+   },
+   "attack_labels": [
+    "mirai"
+   ]
+  },
+  "Provision_PT_737E_Security_Camera": {
+   "budgets": {
+    "0.01": {
+     "IF": {
+      "thr": 1.2333,
+      "fpr_achieved": 0.011,
+      "tdr": 1.0
+     },
+     "OCSVM": {
+      "thr": 0.9908,
+      "fpr_achieved": 0.0,
+      "tdr": 1.0
+     },
+     "AE": {
+      "thr": -0.0216,
+      "fpr_achieved": 0.0037,
+      "tdr": 1.0
+     },
+     "max": {
+      "thr": 1.4114,
+      "fpr_achieved": 0.0037,
+      "tdr": 1.0
+     },
+     "mean": {
+      "thr": 0.7004,
+      "fpr_achieved": 0.0074,
+      "tdr": 1.0
+     },
+     "overlap": {
+      "n_attack_windows": 1363,
+      "caught_max_missed_mean": 0,
+      "caught_mean_missed_max": 0,
+      "caught_both": 1363,
+      "missed_both": 0
+     }
+    },
+    "0.0145": {
+     "IF": {
+      "thr": 1.2237,
+      "fpr_achieved": 0.011,
+      "tdr": 1.0
+     },
+     "OCSVM": {
+      "thr": 0.7969,
+      "fpr_achieved": 0.0037,
+      "tdr": 1.0
+     },
+     "AE": {
+      "thr": -0.0308,
+      "fpr_achieved": 0.0037,
+      "tdr": 1.0
+     },
+     "max": {
+      "thr": 1.298,
+      "fpr_achieved": 0.0074,
+      "tdr": 1.0
+     },
+     "mean": {
+      "thr": 0.5333,
+      "fpr_achieved": 0.0147,
+      "tdr": 1.0
+     },
+     "overlap": {
+      "n_attack_windows": 1363,
+      "caught_max_missed_mean": 0,
+      "caught_mean_missed_max": 0,
+      "caught_both": 1363,
+      "missed_both": 0
+     }
+    }
+   },
+   "attack_labels": [
+    "mirai"
+   ]
+  },
+  "Provision_PT_838_Security_Camera": {
+   "budgets": {
+    "0.01": {
+     "IF": {
+      "thr": 1.0861,
+      "fpr_achieved": 0.0147,
+      "tdr": 1.0
+     },
+     "OCSVM": {
+      "thr": 1.2693,
+      "fpr_achieved": 0.0074,
+      "tdr": 1.0
+     },
+     "AE": {
+      "thr": 0.1296,
+      "fpr_achieved": 0.011,
+      "tdr": 1.0
+     },
+     "max": {
+      "thr": 1.3449,
+      "fpr_achieved": 0.0184,
+      "tdr": 1.0
+     },
+     "mean": {
+      "thr": 0.816,
+      "fpr_achieved": 0.0037,
+      "tdr": 1.0
+     },
+     "overlap": {
+      "n_attack_windows": 1363,
+      "caught_max_missed_mean": 0,
+      "caught_mean_missed_max": 0,
+      "caught_both": 1363,
+      "missed_both": 0
+     }
+    },
+    "0.0145": {
+     "IF": {
+      "thr": 1.0449,
+      "fpr_achieved": 0.0257,
+      "tdr": 1.0
+     },
+     "OCSVM": {
+      "thr": 1.1913,
+      "fpr_achieved": 0.0074,
+      "tdr": 1.0
+     },
+     "AE": {
+      "thr": 0.096,
+      "fpr_achieved": 0.0184,
+      "tdr": 1.0
+     },
+     "max": {
+      "thr": 1.3319,
+      "fpr_achieved": 0.0184,
+      "tdr": 1.0
+     },
+     "mean": {
+      "thr": 0.8074,
+      "fpr_achieved": 0.0037,
+      "tdr": 1.0
+     },
+     "overlap": {
+      "n_attack_windows": 1363,
+      "caught_max_missed_mean": 0,
+      "caught_mean_missed_max": 0,
+      "caught_both": 1363,
+      "missed_both": 0
+     }
+    }
+   },
+   "attack_labels": [
+    "mirai"
+   ]
+  },
+  "SimpleHome_XCS7_1002_WHT_Security_Camera": {
+   "budgets": {
+    "0.01": {
+     "IF": {
+      "thr": -0.0412,
+      "fpr_achieved": 0.0037,
+      "tdr": 1.0
+     },
+     "OCSVM": {
+      "thr": 0.5332,
+      "fpr_achieved": 0.0,
+      "tdr": 1.0
+     },
+     "AE": {
+      "thr": -0.0293,
+      "fpr_achieved": 0.011,
+      "tdr": 1.0
+     },
+     "max": {
+      "thr": 0.5332,
+      "fpr_achieved": 0.0,
+      "tdr": 1.0
+     },
+     "mean": {
+      "thr": 0.1348,
+      "fpr_achieved": 0.0037,
+      "tdr": 1.0
+     },
+     "overlap": {
+      "n_attack_windows": 1363,
+      "caught_max_missed_mean": 0,
+      "caught_mean_missed_max": 0,
+      "caught_both": 1363,
+      "missed_both": 0
+     }
+    },
+    "0.0145": {
+     "IF": {
+      "thr": -0.0913,
+      "fpr_achieved": 0.0147,
+      "tdr": 1.0
+     },
+     "OCSVM": {
+      "thr": 0.4925,
+      "fpr_achieved": 0.0037,
+      "tdr": 1.0
+     },
+     "AE": {
+      "thr": -0.0294,
+      "fpr_achieved": 0.0147,
+      "tdr": 1.0
+     },
+     "max": {
+      "thr": 0.4925,
+      "fpr_achieved": 0.0037,
+      "tdr": 1.0
+     },
+     "mean": {
+      "thr": 0.0771,
+      "fpr_achieved": 0.0037,
+      "tdr": 1.0
+     },
+     "overlap": {
+      "n_attack_windows": 1363,
+      "caught_max_missed_mean": 0,
+      "caught_mean_missed_max": 0,
+      "caught_both": 1363,
+      "missed_both": 0
+     }
+    }
+   },
+   "attack_labels": [
+    "mirai"
+   ]
+  },
+  "SimpleHome_XCS7_1003_WHT_Security_Camera": {
+   "budgets": {
+    "0.01": {
+     "IF": {
+      "thr": -0.1159,
+      "fpr_achieved": 0.0147,
+      "tdr": 1.0
+     },
+     "OCSVM": {
+      "thr": 0.1634,
+      "fpr_achieved": 0.0147,
+      "tdr": 1.0
+     },
+     "AE": {
+      "thr": -0.0883,
+      "fpr_achieved": 0.011,
+      "tdr": 1.0
+     },
+     "max": {
+      "thr": 0.2441,
+      "fpr_achieved": 0.0221,
+      "tdr": 1.0
+     },
+     "mean": {
+      "thr": -0.0189,
+      "fpr_achieved": 0.0257,
+      "tdr": 1.0
+     },
+     "overlap": {
+      "n_attack_windows": 1363,
+      "caught_max_missed_mean": 0,
+      "caught_mean_missed_max": 0,
+      "caught_both": 1363,
+      "missed_both": 0
+     }
+    },
+    "0.0145": {
+     "IF": {
+      "thr": -0.1305,
+      "fpr_achieved": 0.0184,
+      "tdr": 1.0
+     },
+     "OCSVM": {
+      "thr": 0.0569,
+      "fpr_achieved": 0.0221,
+      "tdr": 1.0
+     },
+     "AE": {
+      "thr": -0.0895,
+      "fpr_achieved": 0.011,
+      "tdr": 1.0
+     },
+     "max": {
+      "thr": 0.1954,
+      "fpr_achieved": 0.0257,
+      "tdr": 1.0
+     },
+     "mean": {
+      "thr": -0.0408,
+      "fpr_achieved": 0.0294,
+      "tdr": 1.0
+     },
+     "overlap": {
+      "n_attack_windows": 1363,
+      "caught_max_missed_mean": 0,
+      "caught_mean_missed_max": 0,
+      "caught_both": 1363,
+      "missed_both": 0
+     }
+    }
+   },
+   "attack_labels": [
+    "mirai"
+   ]
+  }
+ },
+ "aggregate_overlap": {
+  "0.01": {
+   "caught_max_missed_mean": 0,
+   "caught_mean_missed_max": 0,
+   "n_attack_windows": 9541,
+   "pct_caught_max_missed_mean": 0.0,
+   "pct_caught_mean_missed_max": 0.0
+  },
+  "0.0145": {
+   "caught_max_missed_mean": 0,
+   "caught_mean_missed_max": 0,
+   "n_attack_windows": 9541,
+   "pct_caught_max_missed_mean": 0.0,
+   "pct_caught_mean_missed_max": 0.0
+  }
+ }
+}

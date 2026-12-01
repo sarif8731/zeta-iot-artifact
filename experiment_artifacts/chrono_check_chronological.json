@@ -1,0 +1,15 @@
+{
+ "mode": "chronological",
+ "n_train": 29728,
+ "n_val": 9909,
+ "n_test": 9911,
+ "train_time_s": 48.2,
+ "thr_instance": 4.376,
+ "thr_window": 3.6465,
+ "fpr_instance": 0.0066,
+ "fpr_window": 0.0067,
+ "n_test_windows": 901,
+ "val_window_score_q99": 3.6465,
+ "test_window_score_median": -0.0475,
+ "test_window_score_max": 6.8656
+}
